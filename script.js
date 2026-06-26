@@ -38,21 +38,21 @@ function mostrar(lista){
 }
 
 
-document.getElementById("a").addEventListener("click", function(){
+document.getElementById("a").addEventListener("click", ()=>{
     let nuevo=obtenerDatos();
     carros.unshift(nuevo);
     mostrar(carros);
 });
 
 
-document.getElementById("b").addEventListener("click", function(){
+document.getElementById("b").addEventListener("click", ()=>{
 let nuevo=obtenerDatos();
     carros.push(nuevo);
     mostrar(carros);
 });
 
 
-document.getElementById("c").addEventListener("click", function(){
+document.getElementById("c").addEventListener("click", ()=>{
     let rojo=carros.find(carro=>carro.color==="rojo");
     if(rojo){
         mostrar([rojo]);
@@ -60,13 +60,13 @@ document.getElementById("c").addEventListener("click", function(){
 });
 
 
-document.getElementById("d").addEventListener("click", function(){
+document.getElementById("d").addEventListener("click", ()=>{
     let rojos=carros.filter(carro=>carro.color==="rojo");
     mostrar(rojos);
 });
 
 
-document.getElementById("e").addEventListener("click", function(){
+document.getElementById("e").addEventListener("click", ()=>{
     mostrar(carros);
 });
 
